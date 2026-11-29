@@ -35,6 +35,8 @@ import rentonHyundai from '@assets/renton-hyundai-dealership-warm-white-roofline
 import rentonHyundaiThumb from '@assets/thumbs/renton-hyundai-dealership-warm-white-roofline-800.webp';
 import rentonKia from '@assets/renton-kia-dealership-warm-white-roofline.webp';
 import rentonKiaThumb from '@assets/thumbs/renton-kia-dealership-warm-white-roofline-800.webp';
+import seattleMulticolor from '@assets/seattle-multicolor-gables-windows-and-front-door.webp';
+import seattleMulticolorThumb from '@assets/thumbs/seattle-multicolor-gables-windows-and-front-door-800.webp';
 import kirklandMulticolor from '@assets/kirkland-multicolor-roofline-and-lit-entry-trees.webp';
 import kirklandMulticolorThumb from '@assets/thumbs/kirkland-multicolor-roofline-and-lit-entry-trees-800.webp';
 import everettMulticolor from '@assets/everett-multicolor-roofline-and-porch-columns.webp';
@@ -55,8 +57,6 @@ import img10 from '@assets/2024-12-25-min_1762058047476.jpg';
 import img10Thumb from '@assets/thumbs/2024-12-25-min_1762058047476-800.webp';
 import img13 from '@assets/2025-10-28-2-min_1762058047476.jpg';
 import img13Thumb from '@assets/thumbs/2025-10-28-2-min_1762058047476-800.webp';
-import img14 from '@assets/2024-10-27-min_1762058047476.jpg';
-import img14Thumb from '@assets/thumbs/2024-10-27-min_1762058047476-800.webp';
 import img15 from '@assets/2024-11-11-2-min_1762058047476.jpg';
 import img15Thumb from '@assets/thumbs/2024-11-11-2-min_1762058047476-800.webp';
 import img16 from '@assets/2024-11-28-2-min_1762058047476.jpg';
@@ -174,6 +174,7 @@ const galleryImages: GalleryImage[] = [
   { id: 70, src: pureWhiteBows, thumb: pureWhiteBowsThumb, alt: "Pure white roofline on every gable, lit porch columns and red window bows on a two story home", category: "Pure White", title: "Pure White Rooflines and Columns" },
   { id: 71, src: rentonHyundai, thumb: rentonHyundaiThumb, alt: "Warm white C9 lights along the roofline of Go Hyundai of Renton", category: "Commercial", title: "Go Hyundai of Renton" },
   { id: 72, src: rentonKia, thumb: rentonKiaThumb, alt: "Warm white C9 lights along the curved roofline and service canopy of Go Kia Renton", category: "Commercial", title: "Go Kia Renton" },
+  { id: 80, src: seattleMulticolor, thumb: seattleMulticolorThumb, alt: "Multicolor lights on the gables, windows and front door of a Seattle home, with a lit tree beside it", category: "Multicolor", title: "Multicolor Gables and Windows, Seattle" },
   { id: 69, src: kirklandMulticolor, thumb: kirklandMulticolorThumb, alt: "Multicolor roofline, lit entry trees and driveway stake lights on a Kirkland home", category: "Multicolor", title: "Multicolor Roofline, Kirkland" },
   { id: 67, src: everettMulticolor, thumb: everettMulticolorThumb, alt: "Multicolor roofline, wrapped porch columns and flower bed lights on an Everett home", category: "Multicolor", title: "Multicolor Roofline, Everett" },
   { id: 1, src: stunningEstate, thumb: stunningEstateThumb, alt: "Estate with custom lighting, wrapped trees, column accents, and landscape features", category: "Custom", title: "Estate with Trees and Columns" },
@@ -193,7 +194,6 @@ const galleryImages: GalleryImage[] = [
   { id: 25, src: multicolorTreeHome, thumb: multicolorTreeHomeThumb, alt: "Modern home with multicolor rooflines and wrapped tree with landscape lighting", category: "Multicolor", title: "Multicolor Roofline and Tree" },
   { id: 27, src: img10, thumb: img10Thumb, alt: "Home with unique architecture", category: "Warm White", title: "Unique Architecture" },
   { id: 28, src: img13, thumb: img13Thumb, alt: "Tree with firework starburst lights", category: "Trees", title: "Starburst Tree" },
-  { id: 29, src: img14, thumb: img14Thumb, alt: "Warm white roofline with multicolor tree", category: "Multicolor", title: "Warm White and Multicolor Tree" },
   { id: 30, src: img15, thumb: img15Thumb, alt: "Modern home with warm white and wreath", category: "Warm White", title: "Warm White with Wreath" },
   { id: 33, src: img22, thumb: img22Thumb, alt: "Multicolor Christmas lights on rooflines", category: "Multicolor", title: "Multicolor Rooflines" },
   { id: 34, src: img24, thumb: img24Thumb, alt: "Custom mistletoe style Christmas lights with red and green bulbs at peaks", category: "Custom", title: "Mistletoe Peaks" },
