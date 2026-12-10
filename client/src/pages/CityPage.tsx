@@ -8,7 +8,7 @@ import LeadFormCard, { type LeadServiceOption } from "@/components/LeadFormCard"
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Check, Star, Shield, Clock, MapPin, Sparkles, TreePine } from "lucide-react";
+import { Check, Star, Shield, MapPin, Sparkles, TreePine } from "lucide-react";
 import VideoShowcaseCard, { VIDEO_SHOWCASE_ITEMS } from "@/components/VideoShowcase";
 import { getCityPhotos } from "@/data/installPhotos";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, businessSchema, BUSINESS_ID } from "@/lib/business";
@@ -128,12 +128,6 @@ export default function CityPage({
 
   const localBusinessSchema = businessSchema();
 
-  const benefits = [
-    { icon: Check, title: "Clear Scheduling", description: `We confirm available installation dates before you book` },
-    { icon: Shield, title: "Licensed & Insured", description: "Professional crews and liability coverage" },
-    { icon: Clock, title: "Free Fixes", description: "A light goes out, we fix it free" },
-    { icon: Star, title: "Commercial-Grade Lights", description: "Outdoor-rated LEDs fitted to your property" },
-  ];
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -263,7 +257,7 @@ export default function CityPage({
             <div className="max-w-4xl mx-auto px-6">
               <LeadFormCard
                 title="Get a free quote"
-                description="Tell us about your home. We'll follow up with pricing and available dates."
+                description="We'll follow up with pricing and dates."
                 submitLabel="Request My Free Estimate"
                 successTitle="Thanks. We've got your request."
                 successDescription={`Our team will review the details and follow up with the best next step for your ${cityName} property.`}
@@ -333,20 +327,10 @@ export default function CityPage({
                 </p>
                 {/* Body link up to the homepage, the page our Google profile points to */}
                 <p className="mt-5 text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                  Every home gets free fixes all season and takedown included. Read more about our{" "}
+                  Free fixes and takedown are included. More on our{" "}
                   <Link href="/" className="font-semibold text-primary underline underline-offset-4">Christmas light installation</Link>{" "}
-                  across the Seattle area and the Eastside.
+                  across Seattle and the Eastside.
                 </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                {benefits.map((benefit, index) => (
-                  <Card key={index} className="p-6 hover-elevate">
-                    <benefit.icon className="w-12 h-12 text-primary mb-4" />
-                    <h3 className="font-bold text-lg mb-2 text-foreground">{benefit.title}</h3>
-                    <p className="text-muted-foreground">{benefit.description}</p>
-                  </Card>
-                ))}
               </div>
             </div>
           </section>
@@ -359,9 +343,6 @@ export default function CityPage({
                   <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6 text-foreground">
                     Neighborhoods We Serve in {cityName}
                   </h2>
-                  <p className="text-xl text-muted-foreground">
-                    Fill out the form and we'll confirm availability.
-                  </p>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
@@ -410,9 +391,6 @@ export default function CityPage({
               <h2 className="font-serif text-4xl md:text-5xl font-bold mb-8 text-brand-blue">
                 Let's plan your lights.
               </h2>
-              <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
-                Tell us what you'd like to light. We'll confirm pricing and available dates.
-              </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button 
                   onClick={scrollToQuote}

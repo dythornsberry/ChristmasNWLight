@@ -198,13 +198,7 @@ export default function AboutPage() {
                   Local crew. Full-season service.
                 </h2>
                 <div className="space-y-4 text-base leading-7 text-muted-foreground sm:text-lg">
-                  <p>
-                    We supply commercial-grade lights for rooflines, trees, and landscaping across Greater Seattle.
-                  </p>
-                  <p className="font-semibold text-foreground">
-                    Clean installs, free fixes, and takedown included.
-                  </p>
-                  <p>Licensed, bonded, and insured.</p>
+                  <p>Commercial-grade lights, free fixes, and takedown included.</p>
                 </div>
                 <Button
                   onClick={scrollToQuote}
