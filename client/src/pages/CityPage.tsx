@@ -320,7 +320,7 @@ export default function CityPage({
                 </h2>
                 {/* Prices match the FAQ and pricing page. Keep them in sync. */}
                 <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed" data-testid="city-cost">
-                  Christmas light installation in {cityName} starts at $800. Most homes land between $900 and $1,600, depending on how much you want lit up. We price the whole job, not by the foot, and the lights are included. See{" "}
+                  Christmas light installation in {cityName} starts at $800. We price the whole job, not by the foot, and the lights are included. See{" "}
                   <Link href="/investment-guide" className="font-semibold text-primary underline underline-offset-4">pricing examples</Link>{" "}
                   or read{" "}
                   <Link href="/blog/how-much-does-christmas-light-installation-cost" className="font-semibold text-primary underline underline-offset-4">what goes into the cost</Link>.

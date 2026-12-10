@@ -26,7 +26,7 @@ export default function FAQPage() {
       questions: [
         {
           question: "How much does Christmas light installation cost?",
-          answer: "Installs start at $800. Most homes land between $900 and $1,600, depending on how much you want lit up. We price the whole job, not by the foot. Steep roofs and big trees cost more. The lights are included."
+          answer: "Installs start at $800. We price the whole job, not by the foot. Steep roofs and big trees cost more. The lights are included."
         },
         {
           question: "How do I get a quote? Do you need to come out?",
