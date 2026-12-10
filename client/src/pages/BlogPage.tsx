@@ -20,7 +20,7 @@ export default function BlogPage() {
 
   const blogPosts = getAllBlogPosts();
 
-  const categories = ["All", "Trends", "Buying Guide", "Installation", "Planning", "Safety"];
+  const categories = ["All", "Buying Guide", "Installation", "Planning", "Safety"];
   const [selectedCategory, setSelectedCategory] = useState("All");
   const filteredPosts = selectedCategory === "All"
     ? blogPosts
