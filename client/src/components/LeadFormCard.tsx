@@ -244,7 +244,7 @@ export default function LeadFormCard({
             <h2 className="font-serif text-2xl font-bold text-foreground">{title}</h2>
             {description ? <p className="mt-2 text-sm leading-6 text-muted-foreground">{description}</p> : null}
             <p className="mt-3 text-sm leading-6 text-foreground" data-testid={`${testIdPrefix}-seasonal-note`}>
-              Up for the season, down after the holidays.{" "}
+              Christmas lights, installed for the season and taken down after.{" "}
               <span className="font-semibold">Installs start at $800.</span> <strong className="font-bold">Next-day installs. Lights up as soon as tomorrow.</strong>
             </p>
           </div>
