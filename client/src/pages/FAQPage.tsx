@@ -72,7 +72,7 @@ export default function FAQPage() {
       questions: [
         {
           question: "How soon can you install?",
-          answer: "Lights up in 7 days or less after you approve your quote. Guaranteed. We schedule by neighborhood and text you the day before."
+          answer: "We do next-day installs. Approve your quote and your lights can be up as soon as tomorrow. We text you to confirm the time."
         },
         {
           question: "When do you take them down?",
