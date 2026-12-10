@@ -230,14 +230,14 @@ Ready to skip the ladder and enjoy the holidays? We're booking installations now
     title: "When Should You Book Christmas Light Installation?",
     seoTitle: "When to Book Christmas Light Installation",
     slug: "book-christmas-lights-september",
-    excerpt: "Earlier gives you more dates to pick from, but most installs still go up within a week of booking.",
+    excerpt: "Earlier gives you more dates to pick from, and we do next-day installs, so your lights can be up as soon as tomorrow.",
     category: "Planning",
     publishDate: "2026-01-12",
     updatedDate: "2026-10-30",
     readTime: "3 min read",
-    metaDescription: "When to book Christmas light installation in Seattle and the Eastside. Earlier means more dates to pick from, and most installs go up within a week.",
+    metaDescription: "When to book Christmas light installation in Seattle and the Eastside. Earlier means more dates to pick from, and we do next-day installs.",
     content: `
-Short answer: the earlier you ask for a quote, the more install dates you get to pick from. But you probably haven't missed anything. Most of our installs go up within a week of approving the quote.
+Short answer: the earlier you ask for a quote, the more install dates you get to pick from. But you probably haven't missed anything. We do next-day installs, so once you approve the quote your lights can be up as soon as tomorrow.
 
 ## How the season usually goes
 
