@@ -89,7 +89,7 @@ try {
     ["link-hero-gallery", "/gallery", '[data-testid="button-filter-warm-white"]'],
     ["button-view-gallery", "/gallery", '[data-testid="button-filter-warm-white"]'],
     ["link-home-pricing", "/investment-guide", "h1"],
-    ["link-home-team", "/about", '[data-testid="installer-ryder"]'],
+    ["link-home-team", "/about", '[data-testid="installer-james"]'],
     ["button-cta-quote", "/contact", '[data-testid="contact-submit"]'],
     ["button-footer-quote", "/contact", '[data-testid="contact-submit"]'],
   ]) {

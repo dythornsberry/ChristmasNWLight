@@ -63,7 +63,6 @@ try {
         await page.click(`[data-testid="city-${slug}-submit"]`);
         await page.waitForSelector(`[data-testid="city-${slug}-full-name"][aria-invalid="true"]`);
       } else if (slug === "about") {
-        assert(await page.$('[data-testid="installer-ryder"]'));
         assert(await page.$('[data-testid="installer-james"]'));
         assert(await page.$('[data-testid="img-about-dylan"]'));
         assert.match(state.text, /Licensed, bonded, and insured/);

@@ -21,14 +21,6 @@ const installers = [
     origin: "50% 50%",
   },
   {
-    name: "Ryder",
-    role: "Installer",
-    photo: "/images/team/ryder.webp",
-    bio: "Ryder is in his third year with our team. When he's not installing Christmas lights, he enjoys the outdoors and working on cars.",
-    scale: 1.45,
-    origin: "50% 70%",
-  },
-  {
     name: "James",
     role: "Installer",
     photo: "/images/team/james.webp",
@@ -127,7 +119,7 @@ export default function AboutPage() {
               <h2 id="meet-the-crew" className="mb-8 font-serif text-3xl font-bold text-foreground sm:text-4xl">
                 Meet the crew
               </h2>
-              <div className="grid gap-x-6 gap-y-10 sm:grid-cols-3">
+              <div className="mx-auto grid max-w-3xl gap-x-6 gap-y-10 sm:grid-cols-2">
                 {installers.map((installer) => (
                   <article key={installer.name} data-testid={`installer-${installer.name.split(" ")[0].toLowerCase()}`}>
                     <div className="aspect-[4/5] overflow-hidden rounded-lg bg-muted">
