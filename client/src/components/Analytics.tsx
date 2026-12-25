@@ -1,9 +1,10 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useLocation } from "wouter";
 import { GA_MEASUREMENT_ID, isAnalyticsEnabled } from "@/lib/analytics";
 
 export default function Analytics() {
   const [location] = useLocation();
+  const firstPageSent = useRef(false);
 
   useEffect(() => {
     if (!isAnalyticsEnabled()) {
@@ -65,7 +66,13 @@ export default function Analytics() {
       return;
     }
 
+    // Google counts later page changes by itself, so only the first page is sent here.
+    if (firstPageSent.current) {
+      return;
+    }
+
     const timeoutId = window.setTimeout(() => {
+      firstPageSent.current = true;
       window.gtag?.("event", "page_view", {
         page_path: location,
         page_location: window.location.href,
