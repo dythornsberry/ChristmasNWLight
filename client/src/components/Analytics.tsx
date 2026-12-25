@@ -13,8 +13,9 @@ export default function Analytics() {
     window.dataLayer = window.dataLayer || [];
     window.gtag =
       window.gtag ||
-      function (...args: any[]) {
-        window.dataLayer?.push(args);
+      function () {
+        // Google's script only acts on real `arguments` objects. It ignores plain arrays.
+        window.dataLayer?.push(arguments);
       };
 
     window.gtag("js", new Date());
